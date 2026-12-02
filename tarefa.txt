@@ -1,2 +1,4 @@
-linha 1
-Linha2 - Branch teste1
+Linha 1
+#Linha2 corrigida manualmente
+Linha2 - Branch Funcionalidade1
+Linha3 - Branch Funcionalidade2 # corrigida após conflito de merge
